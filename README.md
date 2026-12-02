@@ -19,8 +19,8 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts --input input/snapshot.json
 ```
 
 Node.js 22.18 or later, standard library only, no install step. `main.ts` reads the sealed snapshot
-(`input/snapshot.json`, DefiLlama `https://api.llama.fi/protocols` fetched 2026-11-14), scores the
-board and writes `out/`:
+the grader places at `input/snapshot.json` (DefiLlama `https://api.llama.fi/protocols` fetched
+2026-11-14), scores the board and writes `out/`:
 
 - `board.json` — 200 ranked rows (the 40-protocol watchlist plus 160 early rows below the floor),
   each with an implied value and a six-step farm plan
@@ -69,7 +69,8 @@ set aside with their market caps shown — the market's own values, never mixed 
 - `vendor/makefun-board.ts` — make.fun's dashboard-dossier library, byte for byte the kit's copy
 - `dashboard/` — `index.html`, `app.css`, `app.js`: the static page, no framework, no network
 - `screenshots/` — the three screenshots the dossier carries
-- `input/snapshot.json` — the sealed DefiLlama snapshot this entry was built and graded on
+- `input/snapshot.json` — the sealed DefiLlama snapshot, supplied by the grader at this path when
+  the entry runs; not committed to this repository
 
 ---
 
